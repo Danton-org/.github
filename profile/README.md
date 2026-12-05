@@ -18,7 +18,7 @@ Nossos projetos combinam arquitetura limpa, testes automatizados e entrega cont�
 | :--- | :--- | :--- | :---: |
 | [**Danton-org/DietIA**](https://github.com/Danton-org/DietIA) | Plataforma de nutrição personalizada movida por IA multimodal (texto, áudio e foto), assistente **Chiqo** via WhatsApp e Plataforma Web do Paciente/Nutricionista. | `Python` `FastAPI` `PostgreSQL` `Valkey` `HTMX` `Docker` | Em desenvolvimento ativo |
 | [**Danton-org/CuiaHeads-Overpowered-Game**](https://github.com/Danton-org/CuiaHeads-Overpowered-Game) | Jogo 2D de ação e combate em arena com sistema de buffs, animações customizadas e efeitos sonoros, criado para a Game Jam Construct x CrazyGames. | `Construct 2` `Event Sheets` `Pixel/2D Art` | Protótipo / Game Jam |
-| [**Danton-org/.github**](https://github.com/Danton-org/.github) | Perfil institucional, governança de engenharia, templates e workflows compartilhados da organização. | `Markdown` `GitHub Actions` `Pytest` | Ativo |
+| [**Danton-org/mendel**](https://github.com/Danton-org/mendel) | Interface de chat baseada na web e servidor de teste da Evolution API pronto para uso. | `Evolution API` `TypeScript`| Ativo |
 
 ---
 
