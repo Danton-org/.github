@@ -7,7 +7,6 @@ Nossos projetos combinam arquitetura limpa, testes automatizados e entrega cont�
 > [!IMPORTANT]
 > **Foco Técnico:**
 > - **IA Aplicada & HealthTech:** agentes multimodais, RAG híbrido, automação conversacional e sistemas baseados em dados.
-> - **Desenvolvimento de Jogos:** prototipagem rápida para Game Jams, sistemas de combate, geração procedural e gameplay.
 > - **Qualidade de Software:** arquitetura modular, CI/CD obrigatório, revisão de código e documentação padronizada.
 
 ---
@@ -37,7 +36,6 @@ Nossos projetos combinam arquitetura limpa, testes automatizados e entrega cont�
 - **Backend & IA:** **Python 3.12+**, **FastAPI**, **Pydantic / Pydantic-AI**, **SQLAlchemy Async**, **C# / .NET**
 - **Dados & Mensageria:** **PostgreSQL (`pgvector` / `pg_trgm`)**, **Valkey**, **Evolution API (WhatsApp)**
 - **Frontend Web:** **HTML5**, **CSS3**, **JavaScript**, **HTMX**, **Beer CSS**, **Tailwind CSS**
-- **Jogos & Gráficos:** **Unity (C# / HLSL / URP)**, **Construct 2**
 - **DevOps & Qualidade:** **Docker & Docker Compose**, **GitHub Actions**, **Pytest**, **Ruff**, **Conventional Commits**
 
 ---
