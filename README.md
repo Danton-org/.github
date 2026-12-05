@@ -7,7 +7,6 @@ Nossos projetos combinam arquitetura limpa, testes automatizados e entrega cont�
 > [!IMPORTANT]
 > **Foco Técnico:**
 > - **IA Aplicada & HealthTech:** agentes multimodais, RAG híbrido, automação conversacional e sistemas baseados em dados.
-> - **Desenvolvimento de Jogos:** prototipagem rápida para Game Jams, sistemas de combate, geração procedural e gameplay.
 > - **Qualidade de Software:** arquitetura modular, CI/CD obrigatório, revisão de código e documentação padronizada.
 
 ---
@@ -17,7 +16,6 @@ Nossos projetos combinam arquitetura limpa, testes automatizados e entrega cont�
 | Repositório | Escopo | Stack Principal | Status |
 | :--- | :--- | :--- | :---: |
 | [**Danton-org/DietIA**](https://github.com/Danton-org/DietIA) | Plataforma de nutrição personalizada movida por IA multimodal (texto, áudio e foto), assistente **Chiqo** via WhatsApp e Plataforma Web do Paciente/Nutricionista. | `Python` `FastAPI` `PostgreSQL` `Valkey` `HTMX` `Docker` | Em desenvolvimento ativo |
-| [**Danton-org/CuiaHeads-Overpowered-Game**](https://github.com/Danton-org/CuiaHeads-Overpowered-Game) | Jogo 2D de ação e combate em arena com sistema de buffs, animações customizadas e efeitos sonoros, criado para a Game Jam Construct x CrazyGames. | `Construct 2` `Event Sheets` `Pixel/2D Art` | Protótipo / Game Jam |
 | [**Danton-org/mendel**](https://github.com/Danton-org/mendel) | Interface de chat baseada na web e servidor de teste da Evolution API pronto para uso. | `Evolution API` `TypeScript`| Ativo |
 
 ---
@@ -29,7 +27,6 @@ Nossos projetos combinam arquitetura limpa, testes automatizados e entrega cont�
 | **Bruno Danton** | `@BrunoDanton` | Fundador, Arquitetura de Software, Backend Python/C#, IA Aplicada & Game Dev |
 | **Gabriel Santos** | `@gbr-ufs` | Segurança, Backend, DevOps, CI/CD & Infraestrutura |
 | **Eduardo Souza** | `@EdmSouza` | Painel Clínico B2B & Base de Conhecimento |
-| **Everton Carlos** | `@everto-API` | Game Design, Sistemas de Combate & Lógica de Jogos |
 | **Dávisson Cavalcante** | `@DavissonC` | Colaborador — Engenharia de Software & Integrações |
 
 ---
@@ -39,7 +36,6 @@ Nossos projetos combinam arquitetura limpa, testes automatizados e entrega cont�
 - **Backend & IA:** **Python 3.12+**, **FastAPI**, **Pydantic / Pydantic-AI**, **SQLAlchemy Async**, **C# / .NET**
 - **Dados & Mensageria:** **PostgreSQL (`pgvector` / `pg_trgm`)**, **Valkey**, **Evolution API (WhatsApp)**
 - **Frontend Web:** **HTML5**, **CSS3**, **JavaScript**, **HTMX**, **Beer CSS**, **Tailwind CSS**
-- **Jogos & Gráficos:** **Unity (C# / HLSL / URP)**, **Construct 2**
 - **DevOps & Qualidade:** **Docker & Docker Compose**, **GitHub Actions**, **Pytest**, **Ruff**, **Conventional Commits**
 
 ---
